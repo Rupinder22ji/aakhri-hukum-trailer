@@ -2,17 +2,15 @@
 
 ![AAKHRI HUKUM Thumbnail](THUMBNAIL.png)
 
-## Direct Download
+## Direct Download Links
 
-Download the finished **`1920×1080`, `24 FPS`, `120.000s` MP4 trailer (`106 MB`)** and production assets from the **[v1.0 Release](https://github.com/Rupinder22ji/aakhri-hukum-trailer/releases/tag/v1.0)**:
-
-- `FINAL_TRAILER.mp4` — `1920×1080`, 24 FPS, 2880 frames, exact `120.000s`, H.264 + AAC 48 kHz stereo (`106 MB`)
-- `BACKGROUND_MUSIC.wav` — Original `120.000s` 48 kHz stereo orchestral + Punjabi dhol score (`22 MB`)
-- `THUMBNAIL.png` — Theatrical dual-portrait poster (`1920×1080`)
-- `HERO_REFERENCE.png` — Arjun Rathore character reference
-- `VILLAIN_REFERENCE.png` — Rudra Singh character reference
-- `TRAILER_SCRIPT.txt` — Full 9-beat screenplay & shot list
-- `HINDI_DIALOGUES.txt` — Hindi (Devanagari), Roman transliteration, English translation, timecodes & voice direction
+- **[FINAL_TRAILER.mp4 (`80 MB` — Direct Download)](https://github.com/Rupinder22ji/aakhri-hukum-trailer/raw/main/FINAL_TRAILER.mp4)** — `1920×1080`, `24 FPS`, `2880` frames, exact `120.000s`, H.264 High Profile (`5.4 Mbps`) + AAC `48 kHz` stereo (`160 kbps`).
+- **[BACKGROUND_MUSIC.wav (`22 MB` — Direct Download)](https://github.com/Rupinder22ji/aakhri-hukum-trailer/raw/main/BACKGROUND_MUSIC.wav)** — Original `120.000s` `48 kHz` stereo orchestral + Punjabi dhol score.
+- **[THUMBNAIL.png](https://github.com/Rupinder22ji/aakhri-hukum-trailer/raw/main/THUMBNAIL.png)** — Theatrical `1920×1080` dual-portrait poster.
+- **[HERO_REFERENCE.png](https://github.com/Rupinder22ji/aakhri-hukum-trailer/raw/main/HERO_REFERENCE.png)** — Arjun Rathore character reference.
+- **[VILLAIN_REFERENCE.png](https://github.com/Rupinder22ji/aakhri-hukum-trailer/raw/main/VILLAIN_REFERENCE.png)** — Rudra Singh character reference.
+- **[TRAILER_SCRIPT.txt](https://github.com/Rupinder22ji/aakhri-hukum-trailer/blob/main/TRAILER_SCRIPT.txt)** — Full 9-beat screenplay & shot list.
+- **[HINDI_DIALOGUES.txt](https://github.com/Rupinder22ji/aakhri-hukum-trailer/blob/main/HINDI_DIALOGUES.txt)** — Hindi (Devanagari), Roman transliteration, English translation, timecodes & voice direction.
 
 ## Production Note
 
