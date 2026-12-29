@@ -1,0 +1,228 @@
+================================================================================
+AAKHRI HUKUM (आख़िरी हुक्म) — 2-MINUTE THEATRICAL ACTION TRAILER
+MASTER SCREENPLAY, SHOT LIST & TECHNICAL PRODUCTION SCRIPT
+================================================================================
+
+Title:          AAKHRI HUKUM (आख़िरी हुक्म)
+Genre:          Bollywood Mass Action Thriller
+Language:       Hindi (with English theatrical subtitles)
+Runtime:        Exactly 02:00.000 (120 seconds, 2880 frames)
+Format:         1920 x 1080 (16:9), 24 FPS, H.264 MP4, AAC 48 kHz Stereo
+Director Note:  Neo-noir Punjabi atmosphere fused with high-octane theatrical
+                Bollywood mass cinema. Steel-blue rain nights contrasted with
+                warm tungsten/amber firelight. Zero graphic gore.
+
+--------------------------------------------------------------------------------
+CHARACTER BIBLE (CONSISTENCY LOCK)
+--------------------------------------------------------------------------------
+HERO — ARJUN RATHORE
+- Age: 30-35, Indian male (former intelligence officer)
+- Hair: Short, sharp black hair, slightly damp in rain shots
+- Facial Hair: Well-trimmed light beard / heavy stubble
+- Wardrobe: Matte black cinematic leather/tactical jacket over dark charcoal tee
+- Performance: Intense, controlled, minimal wasted motion, piercing gaze
+- Reference Asset: HERO_REFERENCE.png
+
+VILLAIN — RUDRA SINGH
+- Age: 40-45, Indian male (powerful criminal businessman)
+- Hair: Sleekly styled salt-and-pepper / jet-black hair swept back
+- Facial Hair: Dense, sharply groomed full beard
+- Wardrobe: Tailored black formal suit, dark charcoal dress shirt, luxury watch
+- Performance: Cold, composed, intimidating, effortless authority
+- Reference Asset: VILLAIN_REFERENCE.png
+
+--------------------------------------------------------------------------------
+ACT-BY-ACT TIMELINE & SHOT LIST
+--------------------------------------------------------------------------------
+
+BEAT 1: 00:00.0 - 00:10.0 | MYSTERIOUS PUNJAB OPENING
+[MUSIC]: Dark atmospheric sub-bass drone, distant eerie wind, bowed strings.
+[SFX]: Low thunder roll, steady monsoon rain, faint flapping police tape.
+
+  S01 | 00:00.0 - 00:05.5 (5.5s) | Wide Drone Aerial
+      Visual: Pre-dawn mist blanketing golden-green mustard fields of rural
+              Punjab. A lonely wet tarmac road slices through the fog; twin
+              headlights creep forward from the horizon.
+      Camera: High aerial push-in slowly descending toward the road.
+      Color:  Deep slate blue, muted mustard, silver fog.
+
+  S02 | 00:05.5 - 00:10.0 (4.5s) | Wide Atmospheric Establishing
+      Visual: Abandoned old Punjab brick haveli gateway in heavy night rain.
+              A flickering warm sodium streetlamp casts long shadows across
+              wet cobblestones and fluttering caution tape.
+      Camera: Slow creep-in with subtle handheld breathing.
+      VO [NARRATOR 00:01.2-00:08.5]:
+          "पंजाब की इस ख़ामोश धरती पर... आज भी हर साया किसी ग़ायब सच की गवाही देता है।"
+
+BEAT 2: 00:10.0 - 00:22.0 | VILLAIN INTRODUCTION (RUDRA SINGH)
+[MUSIC]: Deep brass swells, ominous low-end bass pulse, metallic tension riser.
+[SFX]: Distant lightning crack, glass clink, rain pounding on penthouse glass.
+
+  S03 | 00:10.0 - 00:14.0 (4.0s) | Low-Angle Wide Establishing
+      Visual: Sleek black glass skyscraper towering over Chandigarh at night
+              in torrential rain; subtle lightning lights the storm clouds.
+      Camera: Slow tilt-up emphasizing oppressive vertical power.
+
+  S04 | 00:14.0 - 00:18.0 (4.0s) | Medium Wide Silhouette
+      Visual: Opulent dark luxury penthouse office with floor-to-ceiling wet
+              glass overlooking glittering city lights. Rudra Singh stands in
+              his black formal suit holding a crystal glass, back to camera.
+      Camera: Slow lateral dolly glide revealing the empire behind him.
+
+  S05 | 00:18.0 - 00:22.0 (4.0s) | Dramatic Close-Up
+      Visual: Rudra Singh (40-45, groomed beard, black suit) facing camera in
+              chiaroscuro amber rim light, cold unflinching eyes, slight smirk.
+      Camera: Locked slow push-in toward eyes.
+      DIALOGUE [RUDRA SINGH 00:14.5-00:21.4]:
+          "यहाँ क़ानून काग़ज़ों में रहता है... और हुक्म... मेरी ख़ामोशी से चलता है।"
+
+BEAT 3: 00:22.0 - 00:35.0 | HERO ENTRY (ARJUN RATHORE)
+[MUSIC]: Tension cut -> massive Punjabi dhol + taiko + brass hit on S08 reveal!
+[SFX]: Engine rumble, car door slam, water splash in slow motion, wind gust.
+
+  S06 | 00:22.0 - 00:26.0 (4.0s) | Wide Anamorphic Slow-Motion
+      Visual: Rain-drenched Punjab railway platform / highway nightstop. A
+              black armored SUV rolls out of thick mist, blinding headlights
+              flaring horizontally across falling rain streaks.
+      Camera: Slow tracking glide matching headlight sweep.
+
+  S07 | 00:26.0 - 00:30.0 (4.0s) | Low-Angle Hero Detail
+      Visual: Slow-motion ground-level shot of heavy black leather boots
+              stepping out into a rain puddle, water splashing outward with
+              golden backlight catching the silhouette of a black jacket.
+      Camera: Low push-in following the step.
+      VO [NARRATOR 00:22.8-00:28.2]:
+          "पर जब वो लौटता है... तो खेल नियम से नहीं, हिसाब से होता है।"
+
+  S08 | 00:30.0 - 00:35.0 (5.0s) | Iconic Slow-Motion Hero Entry Close-Up
+      Visual: Arjun Rathore (30-35, short black hair, light beard, matte black
+              jacket), rain glistening on skin, backlight halo, intense gaze.
+      Camera: Dramatic slow push-in synced to the first giant Punjabi dhol drop.
+
+BEAT 4: 00:35.0 - 00:48.0 | EMOTIONAL FAMILY STORY
+[MUSIC]: Sparse mournful piano / bowed cello motif underneath soft rain.
+[SFX]: Quiet rain against windowpane, faint clock tick, emotional sub-swell.
+
+  S09 | 00:35.0 - 00:41.5 (6.5s) | Emotional Insert Close-Up
+      Visual: Inside a dimly lit ancestral Punjab home, Arjun's hand cradles a
+              weathered wooden-framed photograph of two brothers smiling in
+              sunlit mustard fields. Warm tungsten lamp vs cool window rain.
+      Camera: Gentle downward drift from rain light to the photograph.
+
+  S10 | 00:41.5 - 00:48.0 (6.5s) | Intimate Side-Profile Close-Up
+      Visual: Arjun Rathore stands beside a rain-streaked window at night,
+              eyes reflecting quiet grief turning into steel-cold resolve.
+      Camera: Slow intimate push-in.
+      VO [ARJUN RATHORE 00:36.0-00:46.8]:
+          "मेरा भाई सिर्फ़ एक नाम नहीं था... वो मेरी ज़िंदगी की आख़िरी उम्मीद था। और अब... कोई बच कर नहीं जाएगा।"
+
+BEAT 5: 00:48.0 - 01:02.0 | ACTION MONTAGE (ESCALATION)
+[MUSIC]: Driving orchestral percussion, tight Punjabi dhol grooves, brass stabs.
+[SFX]: Tire screech, rain spray, metallic warehouse echo, kinetic whooshes.
+
+  S11 | 00:48.0 - 00:52.5 (4.5s) | Dynamic Wide Tracking
+      Visual: Arjun Rathore strides powerfully into a cavernous steel factory
+              warehouse at night; welding sparks and rain cut through shafts of
+              cold blue and amber industrial light.
+      Camera: Forward tracking push-in with subtle kinetic shake.
+
+  S12 | 00:52.5 - 00:57.5 (5.0s) | High-Speed Night Chase
+      Visual: Black armored SUVs tearing down a rain-soaked Punjab highway at
+              night, rooster tails of water, red brake glare, distant strobe
+              lights reflecting off wet asphalt.
+      Camera: Low lateral whip-tracking motion.
+
+  S13 | 00:57.5 - 01:02.0 (4.5s) | Non-Graphic Action Beat
+      Visual: Cinematic silhouette corridor showdown — Arjun Rathore lunges
+              through swirling rain mist and backlit dust against armored
+              henchmen (pure choreography, zero graphic violence).
+      Camera: High-energy zoom-punch synced to percussive hit.
+      VO [NARRATOR 00:48.8-00:54.5]:
+          "एक नाम। एक नेटवर्क। और एक ज़िद... जो अब नहीं रुकेगी।"
+
+BEAT 6: 01:02.0 - 01:15.0 | HERO AND VILLAIN FACE-OFF
+[MUSIC]: Sudden drop into tense ticking percussion, low ominous brass bend.
+[SFX]: Heavy rain, distant thunder boom, electric tension hum.
+
+  S14 | 01:02.0 - 01:07.5 (5.5s) | Epic Split-Lit Wide Shot
+      Visual: Rain-lashed concrete bridge / rooftop at night. Arjun Rathore
+              stands left in steel-blue light; Rudra Singh stands right with
+              dark-suited guards under umbrellas in warm amber headlight glow.
+      Camera: Balanced slow push-in toward the empty space between them.
+
+  S15 | 01:07.5 - 01:15.0 (7.5s) | Dramatic Face-Off Two-Shot Close-Up
+      Visual: Arjun and Rudra inches apart in pouring rain, jawlines carved by
+              rim lighting, lightning flashing behind them, unblinking eye-lock.
+      Camera: Subtle tension drift with breathing parallax.
+      DIALOGUE [RUDRA SINGH 01:02.8-01:08.2]:
+          "अर्जुन राठौर... तुमने ग़लत दरवाज़ा खटखटाया है।"
+      DIALOGUE [ARJUN RATHORE 01:08.9-01:14.2]:
+          "मैं दरवाज़ा खटखटाने नहीं... तोड़ने आया हूँ।"
+
+BEAT 7: 01:15.0 - 01:32.0 | MASS ACTION MONTAGE (CLIMAX)
+[MUSIC]: Full-throttle Bollywood mass trailer climax — massive double-dhol,
+         orchestral ostinato, braams, ascending risers.
+[SFX]: Distant controlled blast boom, helicopter rotor thump, sparks, rain.
+
+  S16 | 01:15.0 - 01:20.5 (5.5s) | Blockbuster Stunt Silhouette
+      Visual: Arjun Rathore striding calmly away in slow motion from a massive
+              controlled orange-gold fireball behind industrial fuel tankers in
+              pouring night rain, glowing embers sweeping across the lens.
+      Camera: Low heroic push-in with shockwave camera shake on beat.
+
+  S17 | 01:20.5 - 01:26.0 (5.5s) | Sweeping Aerial Searchlight
+      Visual: Drone-style aerial perspective of a tactical black helicopter
+              cutting through storm clouds, blazing white searchlight pinning
+              a black convoy crossing a rain-soaked Punjab bridge.
+      Camera: Sweeping aerial pan with subtle turbulence vibration.
+
+  S18 | 01:26.0 - 01:32.0 (6.0s) | Peak Mass Hero Frame
+      Visual: Arjun Rathore stands defiant in the center of a circle of black
+              SUVs with headlights blazing through dense smoke, sparks, and
+              rain sheets — pure theatrical mass-cinema hero shot.
+      Camera: Fast-to-slow dramatic zoom-in culminating in percussive sting.
+
+BEAT 8: 01:32.0 - 01:45.0 | HERO'S POWERFUL DIALOGUE
+[MUSIC]: Percussion strips away to deep emotional strings + single low drum hit.
+[SFX]: Falling rain, distant fading thunder, resonant vocal presence.
+
+  S19 | 01:32.0 - 01:45.0 (13.0s) | Signature Close-Up Monologue
+      Visual: Ultra-cinematic tight close-up of Arjun Rathore in heavy rain;
+              warm amber firelight illuminates one cheek while cold steel-blue
+              night sculpts the other. Water drips past calm, resolute eyes.
+      Camera: Unhurried theatrical push-in holding steady for peak impact.
+      DIALOGUE [ARJUN RATHORE 01:33.2-01:42.8]:
+          "जब सब कुछ छीन लिया जाए... तो इंसान फ़ैसला नहीं लेता। वो आख़िरी हुक्म सुनाता है।"
+
+BEAT 9: 01:45.0 - 02:00.0 | TITLE REVEAL & COMING SOON
+[MUSIC]: 01:45.0-01:47.0 COMPLETE SILENCE / subtle sub heartbeat ->
+         01:47.0 MASSIVE BRAAM + PUNJABI DHOL + ORCHESTRAL FINAL IMPACT!
+[SFX]: Metallic title slam, ember whoosh, resonant tail fade.
+
+  T01 | 01:45.0 - 01:47.0 (2.0s) | Dramatic Black Hold
+      Visual: Dip to deep theatrical black with drifting warm embers.
+
+  T02 | 01:47.0 - 01:55.0 (8.0s) | Theatrical Title Reveal
+      Visual: Metallic gold-and-ember reveal on dark atmospheric smoke canvas:
+              आख़िरी हुक्म
+              AAKHRI HUKUM
+              Tagline: सत्य नहीं झुकता। (Truth Never Bows.)
+
+  T03 | 01:55.0 - 02:00.0 (5.0s) | Release Card & Fade Out
+      Visual: COMING SOON  |  IN CINEMAS WORLDWIDE
+              Clean theatrical credits bar, gentle fade to black at 02:00.000.
+
+--------------------------------------------------------------------------------
+PRODUCTION PIPELINE NOTE (HONEST DISCLOSURE)
+--------------------------------------------------------------------------------
+Scene plates (19 unique photorealistic 16:9 keyframes) are generated with
+character-reference consistency chaining from HERO_REFERENCE.png and
+VILLAIN_REFERENCE.png. Because no paid AI video-generation API key (e.g.
+fal.ai Kling v3 / Veo 3.1 / Runway) is configured in this VM and no local GPU
+is available, each MP4 clip in ALL_SCENE_CLIPS/ is rendered as a 2.5D animated
+motion-picture animatic (dynamic camera motion, rain/ember/fog VFX, lighting
+pulses, shake impacts, and cinematic color grading). Use the included
+generate_ai_video_clips.py script with a FAL_KEY to upgrade every shot into
+true generative AI image-to-video motion and lip-sync, then re-run
+assemble_trailer.py.
+================================================================================
